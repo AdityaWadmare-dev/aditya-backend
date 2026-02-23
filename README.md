@@ -1,4 +1,4 @@
-# Hi, I'm Aditya 👋
+# Hi, I'm Aditya Wadmare 👋
 
 🎓 BE Computer Engineering (SPPU) – 3rd Year  
 💻 Backend Developer (Python | Flask | Django)  
@@ -49,7 +49,3 @@ Git, GitHub, Postman, VS Code
 
 ---
 
-## 📫 Connect
-
-LinkedIn: (Add your link)  
-Email: (Professional email only)
